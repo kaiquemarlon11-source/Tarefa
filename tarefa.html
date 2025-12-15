@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora IMC</title>
+    <link rel="stylesheet" href="codigo.css" />
+    <script src="calculadora.js" defer></script>
+</head>
+<body>
+    <div class="center">
+        <main class="card" role="main" aria-labelledby="title">
+            <h1 id="title">Calculadora de IMC</h1>
+            <p class="small">Informe seu peso e altura para calcular o Índice de Massa Corporal (IMC).</p>
+
+            <label for="weight">Peso (kg)</label>
+            <input id="weight" type="number" min="0" step="0.1" placeholder="ex: 70.5" />
+
+            <label for="height">Altura (cm)</label>
+            <input id="height" type="number" min="0" step="0.1" placeholder="ex: 175" />
+
+            <div class="row">
+                <button id="calc" class="btn-primary">Calcular</button>
+                <button id="reset" class="btn-ghost" type="button">Limpar</button>
+            </div>
+
+            <div id="output" class="result" aria-live="polite" hidden>
+                <div id="bmiValue" class="bmi-value"></div>
+                <div id="bmiCategory" class="bmi-category"></div>
+                <div id="advice" class="small"></div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
